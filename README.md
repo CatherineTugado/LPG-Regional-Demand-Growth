@@ -52,19 +52,3 @@ Demand strength is measured as volume per 10,000 households, so small regions ar
 └── requirements.txt
 ```
 
-## How to run
-
-```bash
-git clone https://github.com/CatherineTugado/lpg-regional-demand-growth.git
-cd lpg-regional-demand-growth
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-
-PYTHONPATH=src python -m lpg.simulate --seed 7     # regenerate the data (optional)
-PYTHONPATH=src pytest -q
-jupyter notebook notebooks/
-```
-
-## About me
-
-I'm Catherine Tugado, a data scientist with a physics background, working in LPG and energy. I build forecasting, customer analytics and geospatial models that plant, sales and finance teams use. [LinkedIn](https://linkedin.com/in/catherinetugado)

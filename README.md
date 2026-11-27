@@ -4,7 +4,7 @@
 
 Demand strength is measured as volume per 10,000 households, so small regions are compared fairly with big ones. Across 12 Philippine regions, demand tracks **dealer and distributor coverage** almost one-for-one (r = 0.98 for LPG B2C, 0.91 for canisters).
 
-> ⚠️ **All data is simulated.** Company data is confidential, so `src/lpg/simulate.py` generates a realistic Philippine LPG business (3 plants, 12 regions, about 620 accounts, 60,000 plant visits, 2023-2025). Region names are real; volumes, households and accounts are not. The code runs on real gate-log data with the same columns. **Never commit company data.**
+>  **All data is simulated.** Company data is confidential, so `src/lpg/simulate.py` generates a realistic Philippine LPG business (3 plants, 12 regions, about 620 accounts, 60,000 plant visits, 2023-2025). Region names are real; volumes, households and accounts are not. The code runs on real gate-log data with the same columns. **Never commit company data.**
 
 | Business line | Customers | Unit | How it is planned |
 |---|---|---|---|
